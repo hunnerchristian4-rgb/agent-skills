@@ -1,1 +1,30 @@
-{"$schema":"https://skills.sh/schemas/skills.sh.schema.json","groupings":[{"description":"Primary-source public records and genealogy candidate scoring.","skills":["public-records","genealogy-brick-wall"],"title":"Research"},{"description":"Shipping filmable web tools for users, gigs, or press.","skills":["viral-launch"],"title":"Launch"}],"notGrouped":"bottom"}
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "description": "Primary-source public records, FOIA, census data, and genealogy candidate scoring.",
+      "skills": [
+        "public-records",
+        "genealogy-brick-wall",
+        "foia-request",
+        "census-research"
+      ],
+      "title": "Research"
+    },
+    {
+      "description": "Shipping filmable web tools for users, gigs, or press.",
+      "skills": [
+        "viral-launch"
+      ],
+      "title": "Launch"
+    },
+    {
+      "description": "Professor rankings for course planning at any college.",
+      "skills": [
+        "profrank"
+      ],
+      "title": "Education"
+    }
+  ],
+  "notGrouped": "bottom"
+}

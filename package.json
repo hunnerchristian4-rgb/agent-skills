@@ -2,7 +2,7 @@
   "name": "agent-skills",
   "version": "0.1.0",
   "private": true,
-  "description": "Three reusable Agent Skills: public-records research, genealogy brick walls, and viral tool launches.",
+  "description": "Five reusable Agent Skills: public-records research, FOIA requests, census research, genealogy brick walls, and viral tool launches.",
   "files": [
     "skills",
     "public-records",
@@ -10,7 +10,9 @@
     "viral-launch",
     "skills.sh.json",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "foia-request",
+    "census-research"
   ],
   "keywords": [
     "agent-skills",
@@ -18,7 +20,10 @@
     "skills",
     "public-records",
     "genealogy",
-    "viral-launch"
+    "viral-launch",
+    "foia",
+    "census",
+    "public-records-request"
   ],
   "author": "Hunter Christian Smith",
   "license": "MIT",
