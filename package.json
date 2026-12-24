@@ -1,0 +1,36 @@
+{
+  "name": "agent-skills",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Three reusable Agent Skills: public-records research, genealogy brick walls, and viral tool launches.",
+  "files": [
+    "skills",
+    "public-records",
+    "genealogy-brick-wall",
+    "viral-launch",
+    "skills.sh.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "skills",
+    "public-records",
+    "genealogy",
+    "viral-launch"
+  ],
+  "author": "Hunter Christian Smith",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hunnerchristian4-rgb/agent-skills.git"
+  },
+  "homepage": "https://github.com/hunnerchristian4-rgb/agent-skills#readme",
+  "bugs": {
+    "url": "https://github.com/hunnerchristian4-rgb/agent-skills/issues"
+  }
+}

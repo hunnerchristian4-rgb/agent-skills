@@ -1,8 +1,22 @@
 # Agent Skills by Hunter Christian Smith
 
 [![skills.sh](https://skills.sh/b/hunnerchristian4-rgb/agent-skills)](https://skills.sh/hunnerchristian4-rgb/agent-skills)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Node.js >= 22.20](https://img.shields.io/badge/node-%3E%3D22.20-brightgreen.svg)](https://nodejs.org)
+[![Skills: 3](https://img.shields.io/badge/skills-3-blue.svg)](#skills)
 
 Open [Agent Skills](https://agentskills.io/specification) for Claude Code, Codex, Cursor, and other coding agents — primary-source research, genealogy candidate scoring, and launching filmable web tools. MIT licensed.
+
+```text
+"Find 1870 newspaper coverage of Chester County, SC"
+  → public-records: LOC Chronicling America first, date-filtered, cited, confidence-labeled
+
+"Who were this 1870 household's likely enslavers?"
+  → genealogy-brick-wall: ranked candidates with scores, evidence for/against, next record to pull
+
+"Ship this side project so people actually see it"
+  → viral-launch: live-link gate, 15-second demo hook, launch pack, reply automation
+```
 
 ## Install
 
@@ -12,6 +26,7 @@ Install all three skills (interactive — pick skills and agents):
 
 ```bash
 npx skills add hunnerchristian4-rgb/agent-skills
+git clone https://github.com/hunnerchristian4-rgb/agent-skills   # or just read the SKILL.md files
 ```
 
 Install one skill, for Claude Code, globally (available in every project):
@@ -54,6 +69,10 @@ LICENSE
 ```
 
 Each `SKILL.md` follows the Agent Skills specification: YAML frontmatter with `name` (matching its folder) and `description`, then Markdown instructions for the agent.
+
+## Topics
+
+`agent-skills` `claude-code` `codex` `cursor` `skills` `public-records` `genealogy` `family-history` `primary-sources` `viral-launch` `ai-tools`
 
 ## License
 
