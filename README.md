@@ -3,7 +3,7 @@
 [![skills.sh](https://skills.sh/b/hunnerchristian4-rgb/agent-skills)](https://skills.sh/hunnerchristian4-rgb/agent-skills)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Node.js >= 22.20](https://img.shields.io/badge/node-%3E%3D22.20-brightgreen.svg)](https://nodejs.org)
-[![Skills: 3](https://img.shields.io/badge/skills-6-blue.svg)](#skills)
+[![Skills: 6](https://img.shields.io/badge/skills-6-blue.svg)](#skills)
 
 Open [Agent Skills](https://agentskills.io/specification) for Claude Code, Codex, Cursor, and other coding agents — primary-source research, genealogy candidate scoring, and launching filmable web tools. MIT licensed.
 
